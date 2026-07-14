@@ -14,13 +14,7 @@ const Home = () => {
               Karekrest Industries is a U.S.-based organization dedicated to workforce development, sustainable agriculture, public health, and economic growth in underserved communities throughout Africa and the United States.
             </p>
             <div className={styles.heroActions}>
-              <Link to="/programs" className="btn btn-primary">
-                Explore Our Programs
-                <ArrowRight size={18} style={{ marginLeft: '8px' }} />
-              </Link>
-              <Link to="/donate" className="btn btn-accent">
-                Make a Donation
-              </Link>
+              <p style={{ fontSize: '1.25rem', fontWeight: '500' }}>Please <Link to="/contact" style={{ color: 'var(--accent-color)', textDecoration: 'underline' }}>contact us</Link> for more information.</p>
             </div>
           </div>
           <div className={styles.heroImageWrapper}>
@@ -71,7 +65,7 @@ const Home = () => {
               <div className={styles.initiativeContent}>
                 <h3>National Center for Resource Recovery</h3>
                 <p>Driving circular economy innovation, wastewater treatment advancements, and nutrient recovery for sustainable futures.</p>
-                <Link to="/programs" className={styles.textLink}>Learn more <ArrowRight size={16} /></Link>
+                <p>Please <Link to="/contact" style={{ color: 'var(--accent-color)' }}>contact us</Link> for more information.</p>
               </div>
             </div>
             <div className={styles.initiativeCard}>
@@ -81,7 +75,7 @@ const Home = () => {
               <div className={styles.initiativeContent}>
                 <h3>Liberia Economic Development</h3>
                 <p>Empowering youth and women through targeted entrepreneurship, agriculture, and public health programs.</p>
-                <Link to="/programs" className={styles.textLink}>Learn more <ArrowRight size={16} /></Link>
+                <p>Please <Link to="/contact" style={{ color: 'var(--accent-color)' }}>contact us</Link> for more information.</p>
               </div>
             </div>
           </div>

@@ -58,9 +58,9 @@ const Footer = () => {
               <span>contact@karekrest.com</span>
             </li>
           </ul>
-          <Link to="/donate" className="btn btn-accent" style={{ marginTop: '1rem', width: '100%' }}>
-            Make a Donation
-          </Link>
+          <p style={{ marginTop: '1rem', color: 'rgba(255,255,255,0.9)' }}>
+            Please <Link to="/contact" style={{ color: 'var(--accent-color)', textDecoration: 'underline' }}>contact us</Link> for more information.
+          </p>
         </div>
       </div>
 

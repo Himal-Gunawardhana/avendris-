@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 const Research = () => {
   return (
     <div className="section section-bg-white" style={{ minHeight: '70vh' }}>
@@ -14,7 +16,7 @@ const Research = () => {
           <p style={{ maxWidth: '700px', margin: '0 auto 2rem', color: 'rgba(255,255,255,0.9)' }}>
             Our flagship research center dedicated to scalable pilot projects, technology demonstrations, and commercialization pathways for wastewater innovation and nutrient recovery.
           </p>
-          <button className="btn btn-accent">Explore the Center</button>
+          <p style={{ marginTop: '1.5rem', fontSize: '1.1rem' }}>Please <Link to="/contact" style={{ color: 'var(--accent-color)', textDecoration: 'underline' }}>contact us</Link> for more information.</p>
         </div>
       </div>
     </div>

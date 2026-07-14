@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Programs = () => {
   const programs = [
@@ -23,9 +24,7 @@ const Programs = () => {
             <div key={idx} style={{ background: 'white', padding: '2rem', borderRadius: 'var(--radius-md)', boxShadow: 'var(--shadow-sm)', border: '1px solid var(--border-light)' }}>
               <h3 style={{ marginBottom: '1rem', fontSize: '1.25rem' }}>{prog.title}</h3>
               <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>{prog.desc}</p>
-              <button className="btn btn-secondary" style={{ padding: '0.5rem 1rem', fontSize: '0.9rem' }}>
-                View Program <ArrowRight size={14} style={{ marginLeft: '4px' }} />
-              </button>
+              <p style={{ marginTop: '1rem', fontSize: '0.9rem' }}>Please <Link to="/contact" style={{ color: 'var(--accent-color)', textDecoration: 'underline' }}>contact us</Link> for more information.</p>
             </div>
           ))}
         </div>

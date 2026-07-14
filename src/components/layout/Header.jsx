@@ -26,20 +26,10 @@ const Header = () => {
           <Link to="/research" className={`${styles.navLink} ${isActive('/research')}`} onClick={closeMobileMenu}>Research</Link>
           <Link to="/contact" className={`${styles.navLink} ${isActive('/contact')}`} onClick={closeMobileMenu}>Contact</Link>
           
-          <div className={styles.mobileActions}>
-            <Link to="/donate" className="btn btn-secondary" onClick={closeMobileMenu}>
-              <Heart size={18} style={{ marginRight: '8px' }} />
-              Donate
-            </Link>
-          </div>
+
         </nav>
 
-        <div className={styles.desktopActions}>
-          <Link to="/donate" className="btn btn-secondary">
-            <Heart size={18} style={{ marginRight: '8px' }} />
-            Donate
-          </Link>
-        </div>
+
 
         <button className={styles.menuToggle} onClick={toggleMobileMenu} aria-label="Toggle Menu">
           {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}

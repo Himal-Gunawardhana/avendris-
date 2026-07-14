@@ -1,4 +1,5 @@
 import { Heart } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Donate = () => {
   return (
@@ -13,18 +14,13 @@ const Donate = () => {
 
         <div className="grid-2">
           <div style={{ padding: '2rem', background: 'var(--background-light)', borderRadius: 'var(--radius-md)', border: '1px solid var(--border-light)' }}>
-            <h2 style={{ fontSize: '1.5rem', marginBottom: '1.5rem' }}>Make a One-Time Gift</h2>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1rem', marginBottom: '1.5rem' }}>
-              <button className="btn btn-secondary" style={{ background: 'white', color: 'var(--text-main)', border: '1px solid var(--border-light)' }}>$50</button>
-              <button className="btn btn-secondary" style={{ background: 'white', color: 'var(--text-main)', border: '1px solid var(--border-light)' }}>$100</button>
-              <button className="btn btn-secondary" style={{ background: 'white', color: 'var(--text-main)', border: '1px solid var(--border-light)' }}>$250</button>
-              <button className="btn btn-secondary" style={{ background: 'white', color: 'var(--text-main)', border: '1px solid var(--border-light)' }}>$500</button>
-              <button className="btn btn-secondary" style={{ background: 'white', color: 'var(--text-main)', border: '1px solid var(--border-light)' }}>$1000</button>
-              <button className="btn btn-secondary" style={{ background: 'white', color: 'var(--text-main)', border: '1px solid var(--border-light)' }}>Custom</button>
-            </div>
-            <button className="btn btn-primary" style={{ width: '100%' }}>
-              <Heart size={18} style={{ marginRight: '8px' }} /> Donate Now
-            </button>
+            <h2 style={{ marginBottom: '1rem' }}>Support Our Mission</h2>
+            <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
+              We are deeply grateful for your interest in partnering with us to build sustainable futures.
+            </p>
+            <p style={{ fontSize: '1.1rem', fontWeight: '500' }}>
+              Please <Link to="/contact" style={{ color: 'var(--accent-color)', textDecoration: 'underline' }}>contact us</Link> for more information regarding corporate partnerships and donations.
+            </p>
           </div>
 
           <div style={{ padding: '2rem' }}>
