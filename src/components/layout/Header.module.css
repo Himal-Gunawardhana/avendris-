@@ -3,7 +3,7 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 70px;
+  height: 90px;
   background-color: var(--background-white);
   box-shadow: var(--shadow-sm);
   z-index: 1000;
@@ -24,7 +24,7 @@
 }
 
 .logoImg {
-  height: 65px; /* Increased logo size */
+  height: 80px; /* Increased logo size */
   width: auto;
   max-width: 100%;
 }
@@ -84,10 +84,10 @@
   
   .nav {
     position: fixed;
-    top: 70px;
+    top: 90px;
     left: -100%;
     width: 100%;
-    height: calc(100vh - 70px);
+    height: calc(100vh - 90px);
     background-color: var(--background-white);
     flex-direction: column;
     padding: var(--spacing-md);

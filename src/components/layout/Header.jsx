@@ -24,6 +24,11 @@ const Header = () => {
           <Link to="/about" className={`${styles.navLink} ${isActive('/about')}`} onClick={closeMobileMenu}>About</Link>
           <Link to="/programs" className={`${styles.navLink} ${isActive('/programs')}`} onClick={closeMobileMenu}>Programs</Link>
           <Link to="/research" className={`${styles.navLink} ${isActive('/research')}`} onClick={closeMobileMenu}>Research</Link>
+          <Link to="/impact" className={`${styles.navLink} ${isActive('/impact')}`} onClick={closeMobileMenu}>Impact</Link>
+          <Link to="/news" className={`${styles.navLink} ${isActive('/news')}`} onClick={closeMobileMenu}>News</Link>
+          <Link to="/resources" className={`${styles.navLink} ${isActive('/resources')}`} onClick={closeMobileMenu}>Resources</Link>
+          <Link to="/volunteer" className={`${styles.navLink} ${isActive('/volunteer')}`} onClick={closeMobileMenu}>Volunteer</Link>
+          <Link to="/donate" className={`${styles.navLink} ${isActive('/donate')}`} onClick={closeMobileMenu}>Donate</Link>
           <Link to="/contact" className={`${styles.navLink} ${isActive('/contact')}`} onClick={closeMobileMenu}>Contact</Link>
           
 
