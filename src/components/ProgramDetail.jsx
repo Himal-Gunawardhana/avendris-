@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 
-const ProgramDetail = ({ title, description, needStatement, objectives, activities, impact, metrics, partners, funding, reportLink }) => {
+const ProgramDetail = ({ title, description, whoWeServe, activities, outcomes, sustainability, governance }) => {
   return (
     <div>
       <Helmet>
@@ -10,62 +10,53 @@ const ProgramDetail = ({ title, description, needStatement, objectives, activiti
       </Helmet>
 
       {/* Hero */}
-      <section className="section section-bg-dark" style={{ textAlign: 'center', padding: '6rem 0' }}>
+      <section className="section section-bg-dark" style={{ background: '#05101a', textAlign: 'center', padding: '6rem 0' }}>
         <div className="container">
-          <h1 style={{ marginBottom: '1rem', color: 'white' }}>{title}</h1>
-          <p style={{ fontSize: '1.2rem', maxWidth: '800px', margin: '0 auto', color: 'rgba(255,255,255,0.9)' }}>
+          <h1 style={{ marginBottom: '1.5rem', color: 'white', fontSize: 'clamp(2rem, 4vw, 3.5rem)' }}>{title}</h1>
+          <p style={{ fontSize: '1.25rem', maxWidth: '800px', margin: '0 auto', color: 'rgba(255,255,255,0.9)', lineHeight: '1.7' }}>
             {description}
           </p>
         </div>
       </section>
 
       {/* Main Content */}
-      <section className="section section-bg-white">
+      <section className="section section-bg-white" style={{ padding: '5rem 0' }}>
         <div className="container" style={{ maxWidth: '900px' }}>
           
-          <div style={{ marginBottom: '3rem' }}>
-            <h2>Need Statement</h2>
-            <p>{needStatement}</p>
+          <div style={{ marginBottom: '4rem' }}>
+            <h2 style={{ color: 'var(--primary-color)', marginBottom: '1rem' }}>Who We Serve</h2>
+            <p style={{ fontSize: '1.1rem', lineHeight: '1.8', color: 'var(--text-main)' }}>{whoWeServe}</p>
           </div>
 
-          <div style={{ marginBottom: '3rem' }}>
-            <h2>Objectives</h2>
-            <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8' }}>
-              {objectives?.map((obj, i) => <li key={i}>{obj}</li>)}
+          <div style={{ marginBottom: '4rem' }}>
+            <h2 style={{ color: 'var(--primary-color)', marginBottom: '1rem' }}>Core Activities</h2>
+            <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8', fontSize: '1.1rem', color: 'var(--text-main)' }}>
+              {activities?.map((act, i) => <li key={i} style={{ marginBottom: '0.5rem' }}>{act}</li>)}
             </ul>
           </div>
 
-          <div style={{ marginBottom: '3rem' }}>
-            <h2>Activities</h2>
-            <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8' }}>
-              {activities?.map((act, i) => <li key={i}>{act}</li>)}
+          <div style={{ marginBottom: '4rem' }}>
+            <h2 style={{ color: 'var(--primary-color)', marginBottom: '1rem' }}>Measurable Outcomes</h2>
+            <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8', fontSize: '1.1rem', color: 'var(--text-main)' }}>
+              {outcomes?.map((out, i) => <li key={i} style={{ marginBottom: '0.5rem' }}>{out}</li>)}
             </ul>
-          </div>
-
-          <div style={{ marginBottom: '3rem' }}>
-            <h2>Community Impact</h2>
-            <p>{impact}</p>
           </div>
 
           <div className="grid-2" style={{ marginBottom: '3rem', gap: '2rem' }}>
-            <div style={{ background: 'var(--background-light)', padding: '2rem', borderRadius: 'var(--radius-md)' }}>
-              <h3>Metrics & Outcomes</h3>
-              <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8' }}>
-                {metrics?.map((m, i) => <li key={i}>{m}</li>)}
-              </ul>
+            <div style={{ background: 'var(--background-light)', padding: '2.5rem', borderRadius: '16px' }}>
+              <h3 style={{ color: 'var(--primary-color)', marginBottom: '1rem' }}>Sustainability Approach</h3>
+              <p style={{ lineHeight: '1.7', color: 'var(--text-main)' }}>{sustainability}</p>
             </div>
-            <div style={{ background: 'var(--background-light)', padding: '2rem', borderRadius: 'var(--radius-md)' }}>
-              <h3>Key Partners</h3>
-              <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8' }}>
-                {partners?.map((p, i) => <li key={i}>{p}</li>)}
-              </ul>
+            <div style={{ background: 'var(--background-light)', padding: '2.5rem', borderRadius: '16px' }}>
+              <h3 style={{ color: 'var(--primary-color)', marginBottom: '1rem' }}>Governance and Compliance</h3>
+              <p style={{ lineHeight: '1.7', color: 'var(--text-main)' }}>{governance}</p>
             </div>
           </div>
 
-          <div style={{ marginBottom: '3rem', padding: '2rem', border: '1px solid var(--border-light)', borderRadius: 'var(--radius-md)' }}>
-            <h2>Funding Priorities</h2>
-            <p style={{ marginBottom: '1.5rem' }}>{funding}</p>
-            <p><strong>Please <Link to="/contact" style={{ color: 'var(--accent-color)' }}>contact us</Link> for detailed funding opportunities or to request our latest Annual Report.</strong></p>
+          <div style={{ marginTop: '4rem', padding: '3rem', background: '#05101a', borderRadius: '16px', textAlign: 'center', color: 'white' }}>
+            <h2 style={{ color: 'white', marginBottom: '1rem' }}>Get Involved</h2>
+            <p style={{ marginBottom: '2rem', fontSize: '1.1rem', color: 'rgba(255,255,255,0.9)' }}>Interested in supporting or partnering with this program?</p>
+            <Link to="/contact" className="btn btn-primary" style={{ textDecoration: 'none' }}>Contact Us</Link>
           </div>
 
         </div>

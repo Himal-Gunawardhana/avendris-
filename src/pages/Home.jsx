@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Globe, Users, Leaf, Activity } from 'lucide-react';
+import { ArrowRight, Globe, Users, Leaf, Activity, Briefcase, TrendingUp } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
 import styles from './Home.module.css';
 
@@ -8,7 +8,7 @@ const Home = () => {
     <div>
       <Helmet>
         <title>Home - Avendris Foundation</title>
-        <meta name="description" content="Avendris Foundation is a U.S. charitable nonprofit dedicated to expanding economic opportunity through practical education, workforce training, and sustainable agriculture." />
+        <meta name="description" content="Avendris Foundation expands access to workforce training, entrepreneurship education, sustainable agriculture, public health awareness, environmental education, and community economic development." />
       </Helmet>
       
       {/* Premium Hero Section */}
@@ -16,111 +16,104 @@ const Home = () => {
         <div className={`container ${styles.heroContainer}`}>
           <div className={styles.heroContent}>
             <h1 className={styles.heroTitle}>
-              Building Stronger Communities <br />
+              Practical Skills. <br />
               <span className={styles.textGradient}>
-                Through Education, Workforce Development, Sustainable Agriculture, Public Health, Entrepreneurship, and Circular Economy Innovation.
+                Stronger Communities. Sustainable Opportunity.
               </span>
             </h1>
-            <p>
-              Avendris Foundation is a U.S. charitable nonprofit dedicated to expanding economic opportunity through practical education, workforce training, research, partnerships, and community development in the United States, Liberia, and underserved African communities.
+            <p style={{ fontSize: '1.25rem', color: 'rgba(255, 255, 255, 0.8)', marginBottom: '2rem', maxWidth: '700px', lineHeight: '1.7' }}>
+              Avendris Foundation expands access to workforce training, entrepreneurship education, sustainable agriculture, public health awareness, environmental education, and community economic development in the United States, Liberia, and underserved African communities.
             </p>
             <div className={styles.heroActions}>
-              <p style={{ fontSize: '1.1rem', margin: 0, color: 'rgba(255,255,255,0.9)' }}>
-                Please <Link to="/contact" style={{ color: 'var(--accent-color)', fontWeight: '600', textDecoration: 'none', borderBottom: '1px solid var(--accent-color)', paddingBottom: '2px' }}>contact us</Link> for more information.
-              </p>
+              <Link to="/programs" className="btn btn-primary" style={{ textDecoration: 'none', padding: '0.8rem 1.5rem', borderRadius: '8px', fontWeight: '600' }}>Explore Our Programs</Link>
+              <Link to="/donate" className="btn btn-outline" style={{ textDecoration: 'none', color: 'white', borderColor: 'rgba(255,255,255,0.3)', padding: '0.8rem 1.5rem', borderRadius: '8px', fontWeight: '600' }}>Support the Mission</Link>
             </div>
           </div>
           <div className={styles.heroImageWrapper}>
-            <img src="/hero.png" alt="High-tech greenhouse" className={styles.heroImage} />
+            <img src="/hero.png" alt="Avendris Foundation impact" className={styles.heroImage} />
           </div>
         </div>
       </section>
 
-      {/* Premium Mission & Vision Section */}
+      {/* Identity & Focus Section */}
       <section className={styles.missionVisionSection}>
         <div className="container">
-          <div className="grid-2" style={{ gap: '3rem' }}>
+          <div className="grid-3" style={{ gap: '2.5rem' }}>
             <div className={styles.glassCard}>
-              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem', fontSize: '2rem' }}>Our Mission</h2>
-              <p style={{ fontSize: '1.15rem', lineHeight: '1.8', color: 'var(--text-main)' }}>
-                Advance public benefit through education, workforce pathways, sustainable agriculture, entrepreneurship, manufacturing education, environmental stewardship, clean water education, and community resilience.
+              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem', fontSize: '1.75rem' }}>Who We Are</h2>
+              <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: 'var(--text-main)' }}>
+                Avendris Foundation is an independent U.S.-based nonprofit organization created to help individuals and communities build practical pathways toward employment, entrepreneurship, health, resilience, and long-term economic opportunity. We design educational and community-based programs that respond to real barriers, including unemployment, limited access to technical training, food insecurity, weak rural infrastructure, environmental waste, limited public health information, and lack of business support.
               </p>
             </div>
+            
             <div className={styles.glassCard}>
-              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem', fontSize: '2rem' }}>Our Vision</h2>
-              <p style={{ fontSize: '1.15rem', lineHeight: '1.8', color: 'var(--text-main)' }}>
-                Communities where individuals gain practical skills, meaningful employment, healthier environments, and sustainable economic opportunity.
+              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem', fontSize: '1.75rem' }}>What We Do</h2>
+              <ul style={{ fontSize: '1.05rem', lineHeight: '1.7', color: 'var(--text-main)', paddingLeft: '1.2rem', margin: 0 }}>
+                <li style={{ marginBottom: '0.5rem' }}>Prepare people for employment through practical workforce and vocational education.</li>
+                <li style={{ marginBottom: '0.5rem' }}>Support entrepreneurs with business education, mentoring, and market-readiness training.</li>
+                <li style={{ marginBottom: '0.5rem' }}>Advance sustainable agriculture, food security, aquaculture, and climate-smart farming education.</li>
+                <li style={{ marginBottom: '0.5rem' }}>Promote manufacturing, industrial, and circular-economy education.</li>
+                <li style={{ marginBottom: '0.5rem' }}>Provide public health, clean water, sanitation, and environmental awareness programs.</li>
+                <li>Create pathways for youth, immigrants, refugees, unemployed graduates, women, and underserved communities.</li>
+              </ul>
+            </div>
+
+            <div className={styles.glassCard}>
+              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem', fontSize: '1.75rem' }}>Our Geographic Focus</h2>
+              <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: 'var(--text-main)' }}>
+                Our work is designed for communities in the United States and Liberia, with the potential to support mission-aligned partnerships in other underserved African communities. Each initiative must be locally relevant, measurable, financially responsible, and approved through appropriate governance processes.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Impact Summary Section */}
+      {/* Featured Priorities */}
       <section className="section section-bg-white" style={{ padding: '6rem 0' }}>
         <div className="container">
           <div className={styles.sectionHeader}>
-            <h2>Our Global Impact</h2>
-            <p>We believe in scalable, sustainable solutions that drive long-term community economic development.</p>
+            <h2>Featured Priorities</h2>
+            <p>Practical pathways for individual growth and community resilience.</p>
           </div>
           <div className="grid-3" style={{ marginTop: '4rem' }}>
             <div className={styles.impactCard}>
               <div className={styles.iconWrapper}>
-                <Users size={32} className={styles.icon} />
+                <Briefcase size={32} className={styles.icon} />
               </div>
-              <h3>Workforce Development</h3>
-              <p>Equipping individuals with essential skills in healthcare, manufacturing, and technology to thrive in modern economies.</p>
+              <h3>Workforce Advancement</h3>
+              <p>Career education, short courses, certificates, coaching, and job-placement support.</p>
             </div>
             <div className={styles.impactCard}>
               <div className={styles.iconWrapper}>
                 <Leaf size={32} className={styles.icon} />
               </div>
-              <h3>Sustainable Agriculture</h3>
-              <p>Advancing food security and circular economy innovation to build resilient and thriving rural communities.</p>
+              <h3>Sustainable Communities</h3>
+              <p>Agriculture, clean water, resource recovery, environmental stewardship, and community resilience.</p>
             </div>
             <div className={styles.impactCard}>
               <div className={styles.iconWrapper}>
-                <Activity size={32} className={styles.icon} />
+                <TrendingUp size={32} className={styles.icon} />
               </div>
-              <h3>Public Health</h3>
-              <p>Improving health outcomes through education, clean water initiatives, and healthcare workforce training.</p>
+              <h3>Economic Opportunity</h3>
+              <p>Entrepreneurship, small-business education, local partnerships, and responsible earned-income models.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Featured Initiatives */}
+      {/* Closing CTA Section */}
       <section className="section section-bg-dark" style={{ background: '#05101a', padding: '6rem 0' }}>
-        <div className="container">
-          <div className={styles.sectionHeader}>
-            <h2 style={{ color: 'white' }}>Featured Initiatives</h2>
-            <p>Highlighting our premier programs and research centers.</p>
-          </div>
-          <div className="grid-2" style={{ gap: '3rem', marginTop: '4rem' }}>
-            <div className={styles.initiativeCard}>
-              <div className={styles.initiativeImageWrapper}>
-                <img src="/agriculture.png" alt="Innovation" className={styles.initiativeImage} />
-              </div>
-              <div className={styles.initiativeContent}>
-                <h3>National Center for Resource Recovery</h3>
-                <p>Driving circular economy innovation, wastewater treatment advancements, and nutrient recovery for sustainable futures.</p>
-                <Link to="/contact" className={styles.textLink}>
-                  Contact Us <ArrowRight size={16} />
-                </Link>
-              </div>
-            </div>
-            <div className={styles.initiativeCard}>
-              <div className={styles.initiativeImageWrapper}>
-                <img src="/workforce.png" alt="Workforce" className={styles.initiativeImage} />
-              </div>
-              <div className={styles.initiativeContent}>
-                <h3>Liberia Economic Development</h3>
-                <p>Empowering youth and women through targeted entrepreneurship, agriculture, and public health programs.</p>
-                <Link to="/contact" className={styles.textLink}>
-                  Contact Us <ArrowRight size={16} />
-                </Link>
-              </div>
-            </div>
+        <div className="container" style={{ textAlign: 'center', maxWidth: '800px' }}>
+          <h2 style={{ color: 'white', marginBottom: '1.5rem', fontSize: '2.2rem' }}>Building Sustainable Pathways</h2>
+          <p style={{ color: 'rgba(255,255,255,0.8)', fontSize: '1.2rem', lineHeight: '1.8', marginBottom: '3rem' }}>
+            Communities do not become stronger through isolated projects. They become stronger when education, workforce preparation, agriculture, entrepreneurship, public health, and environmental responsibility reinforce one another. Avendris Foundation brings these elements together to create practical, accountable, and sustainable pathways for community advancement.
+          </p>
+          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+            <Link to="/programs" className="btn btn-primary" style={{ padding: '0.75rem 1.5rem', borderRadius: '8px', textDecoration: 'none' }}>Explore Programs</Link>
+            <Link to="/partnerships" className="btn btn-secondary" style={{ padding: '0.75rem 1.5rem', borderRadius: '8px', textDecoration: 'none' }}>Become a Partner</Link>
+            <Link to="/volunteer" className="btn btn-secondary" style={{ padding: '0.75rem 1.5rem', borderRadius: '8px', textDecoration: 'none' }}>Volunteer</Link>
+            <Link to="/donate" className="btn btn-secondary" style={{ padding: '0.75rem 1.5rem', borderRadius: '8px', textDecoration: 'none' }}>Donate</Link>
+            <Link to="/contact" className="btn btn-secondary" style={{ padding: '0.75rem 1.5rem', borderRadius: '8px', textDecoration: 'none' }}>Contact Us</Link>
           </div>
         </div>
       </section>
