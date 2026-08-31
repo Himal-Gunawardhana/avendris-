@@ -1,74 +1,105 @@
 import { Helmet } from 'react-helmet-async';
-import { Link } from 'react-router-dom';
+import { Briefcase, Building2, Landmark, Building, HeartHandshake, Globe } from 'lucide-react';
 
 const Partnerships = () => {
   return (
-    <div>
+    <div className="page-wrapper">
       <Helmet>
         <title>Partnerships - Avendris Foundation</title>
-        <meta name="description" content="We work with organizations that bring expertise, trust, resources, and accountability." />
+        <meta name="description" content="Partnership is part of the CERI model. Avendris Foundation seeks responsible collaboration with employers, educators, and organizations." />
       </Helmet>
-      
+
       {/* Hero Section */}
-      <section className="section" style={{ background: '#05101a', color: 'white', padding: '6rem 0', textAlign: 'center' }}>
-        <div className="container" style={{ maxWidth: '800px' }}>
-          <h1 style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', marginBottom: '1.5rem', background: 'linear-gradient(135deg, var(--secondary-light) 0%, var(--accent-color) 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-            Partnerships That Strengthen Public Benefit
-          </h1>
-          <p style={{ fontSize: '1.25rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.7', marginBottom: '2rem' }}>
-            We work with organizations that bring expertise, trust, resources, and accountability.
-          </p>
-          <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}>
-            <a href="#opportunities" className="btn btn-primary" style={{ textDecoration: 'none' }}>Become a Partner</a>
-            <Link to="/contact" className="btn btn-outline" style={{ textDecoration: 'none', color: 'white', borderColor: 'rgba(255,255,255,0.3)' }}>Contact Our Team</Link>
-          </div>
+      <section className="section bg-primary text-white" style={{ background: 'var(--primary-color)', padding: '5rem 0' }}>
+        <div className="container text-center">
+          <h1 style={{ marginBottom: '1rem', color: 'white' }}>Partnerships</h1>
+          <p style={{ fontSize: '1.25rem', opacity: 0.9, color: 'white' }}>Collaboration for Economic Resilience</p>
         </div>
       </section>
 
-      {/* Intro */}
+      {/* Intro Section */}
       <section className="section section-bg-white" style={{ padding: '4rem 0' }}>
         <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
-          <p style={{ fontSize: '1.2rem', lineHeight: '1.8', color: 'var(--text-main)' }}>
-            Avendris Foundation seeks mission-aligned partnerships with educational institutions, government agencies, employers, healthcare organizations, agricultural organizations, community groups, foundations, corporations, professional associations, and international-development partners.
+          <p style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
+            Partnership is part of the CERI model. Avendris Foundation seeks responsible collaboration among government agencies, employers, colleges, universities, technical schools, workforce organizations, foundations, corporations, community organizations, international-development institutions, municipalities, agriculture organizations, healthcare organizations, manufacturers, financial institutions, and responsible private-sector partners.
           </p>
         </div>
       </section>
 
-      {/* Opportunities & Standards */}
-      <section id="opportunities" className="section section-bg-light" style={{ padding: '5rem 0' }}>
+      {/* Partner Types Grid */}
+      <section className="section" style={{ padding: '4rem 0', background: '#f8f9fa' }}>
         <div className="container">
-          <div className="grid-2" style={{ gap: '3rem' }}>
+          <div className="grid-2" style={{ gap: '2rem' }}>
             
-            <div style={{ background: 'white', padding: '3rem', borderRadius: '16px', border: '1px solid var(--border-light)', boxShadow: 'var(--shadow-sm)' }}>
-              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Partnership Opportunities</h2>
-              <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8', color: 'var(--text-main)', fontSize: '1.1rem' }}>
-                <li>Curriculum and instructor support</li>
-                <li>Workforce referrals and employer engagement</li>
-                <li>Agriculture demonstrations and technical assistance</li>
-                <li>Public health and water education</li>
-                <li>Research and program evaluation</li>
-                <li>Equipment or facility support</li>
-                <li>Volunteer expertise and mentoring</li>
-                <li>Sponsorship and grant collaboration</li>
-              </ul>
+            {/* Employers */}
+            <div style={{ background: 'white', padding: '2.5rem', borderRadius: '12px', boxShadow: '0 4px 15px rgba(0,0,0,0.05)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+              <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                <Briefcase size={28} style={{ color: 'var(--accent-color)' }} />
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)' }}>Employers</h3>
+                <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Curriculum guidance, hiring pipelines, internships, apprenticeships, mentors, equipment support, work-based learning.</p>
+              </div>
             </div>
 
-            <div style={{ background: 'white', padding: '3rem', borderRadius: '16px', border: '1px solid var(--border-light)', boxShadow: 'var(--shadow-sm)' }}>
-              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Partnership Standards</h2>
-              <ul style={{ paddingLeft: '1.5rem', lineHeight: '1.8', color: 'var(--text-main)', fontSize: '1.1rem' }}>
-                <li>Written agreement defining roles, funds, branding, data, equipment, and reporting.</li>
-                <li>Due diligence appropriate to the size and risk of the partnership.</li>
-                <li>No private benefit inconsistent with charitable purposes.</li>
-                <li>No political campaign intervention or unlawful activity.</li>
-                <li>Independent review of conflicts of interest.</li>
-                <li>Clear participant safeguarding and complaint procedures.</li>
-              </ul>
+            {/* Educational Institutions */}
+            <div style={{ background: 'white', padding: '2.5rem', borderRadius: '12px', boxShadow: '0 4px 15px rgba(0,0,0,0.05)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+              <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                <Building2 size={28} style={{ color: 'var(--accent-color)' }} />
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)' }}>Educational Institutions</h3>
+                <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Curriculum alignment, faculty expertise, research, facilities, credentials, technical education.</p>
+              </div>
+            </div>
+
+            {/* Government */}
+            <div style={{ background: 'white', padding: '2.5rem', borderRadius: '12px', boxShadow: '0 4px 15px rgba(0,0,0,0.05)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+              <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                <Landmark size={28} style={{ color: 'var(--accent-color)' }} />
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)' }}>Government</h3>
+                <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Workforce, economic development, rural development, youth, agriculture, public-health education, and community-development partnerships.</p>
+              </div>
+            </div>
+
+            {/* Corporations */}
+            <div style={{ background: 'white', padding: '2.5rem', borderRadius: '12px', boxShadow: '0 4px 15px rgba(0,0,0,0.05)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+              <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                <Building size={28} style={{ color: 'var(--accent-color)' }} />
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)' }}>Corporations</h3>
+                <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Philanthropy, sponsorship, employee volunteering, technology, donated equipment, workforce partnerships, technical expertise.</p>
+              </div>
+            </div>
+
+            {/* Foundations & Philanthropy */}
+            <div style={{ background: 'white', padding: '2.5rem', borderRadius: '12px', boxShadow: '0 4px 15px rgba(0,0,0,0.05)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+              <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                <HeartHandshake size={28} style={{ color: 'var(--accent-color)' }} />
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)' }}>Foundations & Philanthropy</h3>
+                <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Program grants, capacity-building support, challenge grants, evaluation, innovation, community investment.</p>
+              </div>
+            </div>
+
+            {/* International Partners */}
+            <div style={{ background: 'white', padding: '2.5rem', borderRadius: '12px', boxShadow: '0 4px 15px rgba(0,0,0,0.05)', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+              <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                <Globe size={28} style={{ color: 'var(--accent-color)' }} />
+              </div>
+              <div>
+                <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)' }}>International Partners</h3>
+                <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Local implementation, technical expertise, public institutions, universities, community organizations, multilaterals, and development partners.</p>
+              </div>
             </div>
 
           </div>
         </div>
       </section>
-
     </div>
   );
 };

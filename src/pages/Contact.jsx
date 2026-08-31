@@ -1,98 +1,113 @@
 import { Helmet } from 'react-helmet-async';
-import { Mail, MapPin } from 'lucide-react';
+import { Mail, MapPin, Building, Info } from 'lucide-react';
 
 const Contact = () => {
   return (
-    <div>
+    <div className="page-wrapper">
       <Helmet>
         <title>Contact Us - Avendris Foundation</title>
-        <meta name="description" content="Contact Avendris Foundation for general, partnership, and program inquiries." />
+        <meta name="description" content="Contact Avendris Foundation for general inquiries, partnership opportunities, or media requests." />
       </Helmet>
-      
+
       {/* Hero Section */}
-      <section className="section" style={{ background: '#05101a', color: 'white', padding: '6rem 0', textAlign: 'center' }}>
-        <div className="container" style={{ maxWidth: '800px' }}>
-          <h1 style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', marginBottom: '1.5rem', background: 'linear-gradient(135deg, var(--secondary-light) 0%, var(--accent-color) 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-            Contact Us
-          </h1>
-          <p style={{ fontSize: '1.25rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.7' }}>
-            For General, Partnership, and Program Inquiries
-          </p>
+      <section className="section bg-primary text-white" style={{ background: 'var(--primary-color)', padding: '5rem 0' }}>
+        <div className="container text-center">
+          <h1 style={{ marginBottom: '1rem', color: 'white' }}>Contact Us</h1>
+          <p style={{ fontSize: '1.25rem', opacity: 0.9, color: 'white' }}>Get in touch with Avendris Foundation</p>
         </div>
       </section>
 
-      {/* Content */}
-      <section className="section section-bg-light" style={{ padding: '5rem 0' }}>
-        <div className="container" style={{ maxWidth: '900px' }}>
-          <div className="grid-2" style={{ gap: '3rem' }}>
+      <section className="section" style={{ padding: '4rem 0', background: '#f8f9fa' }}>
+        <div className="container">
+          <div className="grid-2" style={{ gap: '4rem' }}>
             
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-              <div style={{ background: 'white', padding: '3rem', borderRadius: '16px', border: '1px solid var(--border-light)', boxShadow: 'var(--shadow-sm)' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
-                  <div style={{ background: 'var(--primary-light)', padding: '0.75rem', borderRadius: '50%', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <Mail size={24} />
+            {/* Contact Information */}
+            <div>
+              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Get In Touch</h2>
+              <p style={{ fontSize: '1.1rem', lineHeight: '1.8', color: 'var(--text-main)', marginBottom: '2.5rem' }}>
+                We welcome inquiries regarding partnerships, charitable programs, media requests, or general information about Avendris Foundation's initiatives.
+              </p>
+              
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+                <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+                  <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                    <Building size={24} style={{ color: 'var(--accent-color)' }} />
                   </div>
-                  <h2 style={{ color: 'var(--primary-color)', margin: 0 }}>Email</h2>
+                  <div>
+                    <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)', fontSize: '1.1rem' }}>Official Mailing Address</h3>
+                    <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>
+                      Avendris Foundation<br />
+                      202 N Cedar Ave Ste Num 1<br />
+                      Owatonna, MN 55060
+                    </p>
+                  </div>
                 </div>
-                <p style={{ color: 'var(--text-main)', fontSize: '1.1rem', marginBottom: '1rem' }}>Our primary point of contact for all inquiries:</p>
-                <a href="mailto:admin@avedrisfoundation.com" style={{ color: 'var(--accent-color)', fontSize: '1.2rem', fontWeight: 'bold', textDecoration: 'none' }}>
-                  admin@avedrisfoundation.com
-                </a>
-              </div>
 
-              <div style={{ background: 'white', padding: '3rem', borderRadius: '16px', border: '1px solid var(--border-light)', boxShadow: 'var(--shadow-sm)' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>
-                  <div style={{ background: 'var(--primary-light)', padding: '0.75rem', borderRadius: '50%', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <MapPin size={24} />
+                <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+                  <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                    <Mail size={24} style={{ color: 'var(--accent-color)' }} />
                   </div>
-                  <h2 style={{ color: 'var(--primary-color)', margin: 0 }}>Mailing Address</h2>
+                  <div>
+                    <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)', fontSize: '1.1rem' }}>General Inquiries</h3>
+                    <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>
+                      info@avendrisfoundation.org
+                    </p>
+                  </div>
                 </div>
-                <p style={{ color: 'var(--text-main)', fontSize: '1.1rem', lineHeight: '1.8', margin: 0 }}>
-                  Avendris Foundation<br />
-                  202 N Cedar Ave, Suite 1<br />
-                  Owatonna, MN 55060<br />
-                  United States
-                </p>
+
+                <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+                  <div style={{ background: 'var(--bg-light)', padding: '1rem', borderRadius: '50%' }}>
+                    <Info size={24} style={{ color: 'var(--accent-color)' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)', fontSize: '1.1rem' }}>Media & Press</h3>
+                    <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>
+                      media@avendrisfoundation.org
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <div style={{ background: 'white', padding: '3rem', borderRadius: '16px', border: '1px solid var(--border-light)', boxShadow: 'var(--shadow-sm)' }}>
-              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Send a Message</h2>
-              <form style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }} onSubmit={(e) => e.preventDefault()}>
-                <div>
-                  <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Name</label>
-                  <input type="text" style={{ width: '100%', padding: '0.75rem', borderRadius: '8px', border: '1px solid var(--border-light)', fontSize: '1rem' }} />
-                </div>
-                <div>
-                  <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Email</label>
-                  <input type="email" style={{ width: '100%', padding: '0.75rem', borderRadius: '8px', border: '1px solid var(--border-light)', fontSize: '1rem' }} />
-                </div>
-                <div>
-                  <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Inquiry Type</label>
-                  <select style={{ width: '100%', padding: '0.75rem', borderRadius: '8px', border: '1px solid var(--border-light)', fontSize: '1rem', background: 'white' }}>
-                    <option>General Inquiry</option>
-                    <option>Partnership</option>
-                    <option>Volunteer</option>
-                    <option>Donation</option>
-                  </select>
-                </div>
-                <div>
-                  <label style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Message</label>
-                  <textarea rows="4" style={{ width: '100%', padding: '0.75rem', borderRadius: '8px', border: '1px solid var(--border-light)', fontSize: '1rem', resize: 'vertical' }}></textarea>
+            {/* Contact Form */}
+            <div style={{ background: 'white', padding: '3rem', borderRadius: '12px', boxShadow: '0 4px 20px rgba(0,0,0,0.05)' }}>
+              <h3 style={{ color: 'var(--primary-color)', marginBottom: '2rem' }}>Send a Message</h3>
+              <form>
+                <div style={{ marginBottom: '1.5rem' }}>
+                  <label htmlFor="name" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Name</label>
+                  <input type="text" id="name" style={{ width: '100%', padding: '0.8rem 1rem', borderRadius: '6px', border: '1px solid #ddd', fontSize: '1rem' }} placeholder="Your name" />
                 </div>
                 
-                <div style={{ background: 'var(--background-light)', padding: '1rem', borderRadius: '8px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                  <strong>Contact Form Notice:</strong> By submitting your information, you agree that Avendris Foundation may contact you regarding your inquiry. We do not sell your information.
+                <div style={{ marginBottom: '1.5rem' }}>
+                  <label htmlFor="email" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Email Address</label>
+                  <input type="email" id="email" style={{ width: '100%', padding: '0.8rem 1rem', borderRadius: '6px', border: '1px solid #ddd', fontSize: '1rem' }} placeholder="your@email.com" />
                 </div>
-
-                <button type="submit" className="btn btn-primary" style={{ padding: '1rem', fontSize: '1.1rem', borderRadius: '8px', border: 'none', cursor: 'pointer' }}>Submit Inquiry</button>
+                
+                <div style={{ marginBottom: '1.5rem' }}>
+                  <label htmlFor="subject" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Subject</label>
+                  <select id="subject" style={{ width: '100%', padding: '0.8rem 1rem', borderRadius: '6px', border: '1px solid #ddd', fontSize: '1rem', background: 'white' }}>
+                    <option>General Inquiry</option>
+                    <option>Partnership Opportunities</option>
+                    <option>Donation Question</option>
+                    <option>Media Request</option>
+                    <option>Program Information</option>
+                  </select>
+                </div>
+                
+                <div style={{ marginBottom: '2rem' }}>
+                  <label htmlFor="message" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Message</label>
+                  <textarea id="message" rows="5" style={{ width: '100%', padding: '0.8rem 1rem', borderRadius: '6px', border: '1px solid #ddd', fontSize: '1rem', resize: 'vertical' }} placeholder="How can we help you?"></textarea>
+                </div>
+                
+                <button type="button" className="btn btn-primary" style={{ width: '100%', padding: '1rem', fontSize: '1.1rem' }}>
+                  Submit Message
+                </button>
               </form>
             </div>
 
           </div>
         </div>
       </section>
-      
     </div>
   );
 };

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 import styles from './Footer.module.css';
 
 const Footer = () => {
@@ -8,69 +8,45 @@ const Footer = () => {
       <div className={`container ${styles.footerTop}`}>
         <div className={styles.footerBrand}>
           <Link to="/" className={styles.logo}>
-            <img src="/logo.png" alt="Karekrest Industries" className={styles.logoImg} />
+            <img src="/logo.png" alt="Avendris Foundation" className={styles.logoImg} />
           </Link>
-          <p className={styles.mission}>
-            Dedicated to workforce development, sustainable agriculture, public health, and economic growth in underserved communities worldwide.
-          </p>
-          <div className={styles.social}>
-            <a href="#" aria-label="Facebook">FB</a>
-            <a href="#" aria-label="Twitter">TW</a>
-            <a href="#" aria-label="LinkedIn">IN</a>
-            <a href="#" aria-label="YouTube">YT</a>
+          <div className={styles.contactInfo} style={{ marginTop: '1.5rem', lineHeight: '1.6' }}>
+            <p><strong>Avendris Foundation</strong></p>
+            <p>202 N Cedar Ave Ste Num 1</p>
+            <p>Owatonna, MN 55060</p>
+            <p>United States</p>
+            <br />
+            <p>EIN: 42-2841497</p>
+            <p>IRS-Recognized 501(c)(3) Public Charity</p>
+            <p>admin@avendrisfoundation.com</p>
           </div>
         </div>
 
         <div className={styles.footerLinks}>
-          <h4>Explore</h4>
-          <ul>
-            <li><Link to="/about">About Us</Link></li>
+          <h4>Navigation</h4>
+          <ul style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0.5rem 2rem' }}>
+            <li><Link to="/about">About</Link></li>
+            <li><Link to="/ceri">CERI</Link></li>
             <li><Link to="/programs">Programs</Link></li>
-            <li><Link to="/research">Research</Link></li>
-            <li><Link to="/volunteer">Volunteer</Link></li>
+            <li><Link to="/partnerships">Partnerships</Link></li>
+            <li><Link to="/impact">Impact</Link></li>
+            <li><Link to="/governance">Governance</Link></li>
+            <li><Link to="/financial-transparency">Financial Transparency</Link></li>
             <li><Link to="/careers">Careers</Link></li>
+            <li><Link to="/contact">Contact</Link></li>
+            <li><Link to="/privacy">Privacy</Link></li>
+            <li><Link to="/terms">Terms</Link></li>
           </ul>
-        </div>
-
-        <div className={styles.footerLinks}>
-          <h4>Resources</h4>
-          <ul>
-            <li><Link to="/partnerships">Partnership Portal</Link></li>
-            <li><Link to="/resources">Resource Center</Link></li>
-            <li><Link to="/media">Media Center</Link></li>
-            <li><Link to="/faq">FAQ</Link></li>
-          </ul>
-        </div>
-
-        <div className={styles.footerContact}>
-          <h4>Contact</h4>
-          <ul>
-            <li>
-              <MapPin size={18} />
-              <span>123 Foundation Way, Suite 400<br/>Washington, DC 20001</span>
-            </li>
-            <li>
-              <Phone size={18} />
-              <span>+1 (800) 123-4567</span>
-            </li>
-            <li>
-              <Mail size={18} />
-              <span>contact@karekrest.com</span>
-            </li>
-          </ul>
-          <p style={{ marginTop: '1rem', color: 'rgba(255,255,255,0.9)' }}>
-            Please <Link to="/contact" style={{ color: 'var(--accent-color)', textDecoration: 'underline' }}>contact us</Link> for more information.
-          </p>
         </div>
       </div>
 
       <div className={styles.footerBottom}>
         <div className={`container ${styles.footerBottomContent}`}>
-          <p>&copy; {new Date().getFullYear()} Karekrest Industries. All rights reserved.</p>
+          <p>&copy; Avendris Foundation. All rights reserved.</p>
           <div className={styles.legalLinks}>
             <Link to="/privacy">Privacy Policy</Link>
-            <Link to="/terms">Terms of Use</Link>
-            <Link to="/accessibility">Accessibility</Link>
+            <Link to="/terms">Terms</Link>
+            <Link to="/nondiscrimination">Nondiscrimination</Link>
           </div>
         </div>
       </div>

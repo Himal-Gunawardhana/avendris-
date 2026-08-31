@@ -1,57 +1,92 @@
 import { Helmet } from 'react-helmet-async';
+import { Users, Briefcase, Award } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Careers = () => {
   return (
-    <div>
+    <div className="page-wrapper">
       <Helmet>
-        <title>Careers and Service Opportunities - Avendris Foundation</title>
-        <meta name="description" content="Explore employment, fellowship, internship, and service opportunities with Avendris Foundation." />
+        <title>Careers & Staffing - Avendris Foundation</title>
+        <meta name="description" content="Executing a public-benefit mission requires highly capable professionals. Explore career opportunities with Avendris Foundation." />
       </Helmet>
-      
+
       {/* Hero Section */}
-      <section className="section" style={{ background: '#05101a', color: 'white', padding: '6rem 0', textAlign: 'center' }}>
-        <div className="container" style={{ maxWidth: '800px' }}>
-          <h1 style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', marginBottom: '1.5rem', background: 'linear-gradient(135deg, var(--secondary-light) 0%, var(--accent-color) 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
-            Careers & Service
-          </h1>
-          <p style={{ fontSize: '1.25rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.7', marginBottom: '2rem' }}>
-            Join our mission to expand economic opportunity and build resilient communities.
+      <section className="section bg-primary text-white" style={{ background: 'var(--primary-color)', padding: '5rem 0' }}>
+        <div className="container text-center">
+          <h1 style={{ marginBottom: '1rem', color: 'white' }}>Careers & Staffing</h1>
+          <p style={{ fontSize: '1.25rem', opacity: 0.9, color: 'white' }}>Build Your Career While Building Communities</p>
+        </div>
+      </section>
+
+      <section className="section section-bg-white" style={{ padding: '4rem 0' }}>
+        <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
+          <p style={{ fontSize: '1.1rem', lineHeight: '1.8' }}>
+            Executing a public-benefit mission requires highly capable professionals. Avendris Foundation seeks to recruit, retain, and develop talented individuals who are committed to our mission of economic resilience.
           </p>
         </div>
       </section>
 
-      {/* Content */}
-      <section className="section section-bg-light" style={{ padding: '5rem 0' }}>
-        <div className="container" style={{ maxWidth: '800px' }}>
-          
-          <div style={{ background: 'white', padding: '3rem', borderRadius: '16px', border: '1px solid var(--border-light)', boxShadow: 'var(--shadow-sm)', marginBottom: '3rem' }}>
-            <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Current Opportunities</h2>
-            <p style={{ lineHeight: '1.8', color: 'var(--text-main)', fontSize: '1.1rem', marginBottom: '1rem' }}>
-              Avendris Foundation may post employment, fellowship, internship, consultancy, volunteer, and Board-service opportunities as organizational capacity grows. 
-            </p>
-            <p style={{ lineHeight: '1.8', color: 'var(--text-main)', fontSize: '1.1rem' }}>
-              All selections should be based on documented qualifications, organizational need, available funding, and equitable recruitment practices.
-            </p>
-          </div>
+      <section className="section" style={{ padding: '4rem 0', background: '#f8f9fa' }}>
+        <div className="container">
+          <div className="grid-2" style={{ gap: '4rem' }}>
+            
+            <div>
+              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Our Approach to Staffing</h2>
+              
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+                <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
+                  <div style={{ background: 'var(--bg-light)', padding: '0.75rem', borderRadius: '50%' }}>
+                    <Users size={20} style={{ color: 'var(--accent-color)' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)', fontSize: '1.1rem' }}>Equal Opportunity</h3>
+                    <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>Avendris Foundation is an equal opportunity employer. For more information, please see our <Link to="/nondiscrimination" style={{ color: 'var(--accent-color)' }}>Nondiscrimination Policy</Link>.</p>
+                  </div>
+                </div>
 
-          <div style={{ background: 'var(--background-light)', padding: '3rem', borderRadius: '16px', marginBottom: '3rem' }}>
-            <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Equal Opportunity Statement</h2>
-            <p style={{ lineHeight: '1.8', color: 'var(--text-main)', fontSize: '1.1rem' }}>
-              Avendris Foundation is committed to equal opportunity and does not discriminate on the basis of race, color, national origin, ethnicity, religion, sex, pregnancy, disability, age, veteran status, or any other status protected by applicable law.
-            </p>
-          </div>
+                <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
+                  <div style={{ background: 'var(--bg-light)', padding: '0.75rem', borderRadius: '50%' }}>
+                    <Briefcase size={20} style={{ color: 'var(--accent-color)' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)', fontSize: '1.1rem' }}>Fair Compensation</h3>
+                    <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>We provide competitive compensation and benefits appropriate for a charitable organization of our size and scope. We do not use unpaid interns to replace paid staff.</p>
+                  </div>
+                </div>
 
-          <div style={{ textAlign: 'center', padding: '2rem' }}>
-            <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', marginBottom: '1rem' }}>Employment and service inquiries:</p>
-            <a href="mailto:admin@avedrisfoundation.com" style={{ color: 'var(--accent-color)', fontSize: '1.3rem', fontWeight: 'bold', textDecoration: 'none' }}>
-              admin@avedrisfoundation.com
-            </a>
-          </div>
+                <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
+                  <div style={{ background: 'var(--bg-light)', padding: '0.75rem', borderRadius: '50%' }}>
+                    <Award size={20} style={{ color: 'var(--accent-color)' }} />
+                  </div>
+                  <div>
+                    <h3 style={{ margin: '0 0 0.5rem 0', color: 'var(--primary-color)', fontSize: '1.1rem' }}>Professional Development</h3>
+                    <p style={{ margin: 0, color: 'var(--text-main)', lineHeight: '1.6' }}>We believe in investing in our team's capacity to deliver stronger programmatic outcomes.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            <div style={{ background: 'white', padding: '3rem', borderRadius: '12px', boxShadow: '0 4px 20px rgba(0,0,0,0.05)' }}>
+              <h2 style={{ color: 'var(--primary-color)', marginBottom: '1.5rem' }}>Open Positions</h2>
+              
+              <div style={{ padding: '2rem', background: '#f1f5f9', borderRadius: '8px', textAlign: 'center', border: '1px dashed #cbd5e1' }}>
+                <Briefcase size={32} style={{ color: '#94a3b8', margin: '0 auto 1rem auto' }} />
+                <h3 style={{ margin: '0 0 0.5rem 0', color: '#475569', fontSize: '1.1rem' }}>No open positions at this time</h3>
+                <p style={{ margin: 0, color: '#64748b', fontSize: '0.95rem' }}>
+                  Please check back later as we continue to grow our initiatives.
+                </p>
+              </div>
+              
+              <div style={{ marginTop: '2rem' }}>
+                 <p style={{ fontSize: '0.95rem', color: 'var(--text-main)', margin: 0 }}>
+                   To submit your resume for future consideration, please email it to <a href="mailto:careers@avendrisfoundation.org" style={{ color: 'var(--accent-color)' }}>careers@avendrisfoundation.org</a> with your area of expertise in the subject line.
+                 </p>
+              </div>
+            </div>
+
+          </div>
         </div>
       </section>
-
     </div>
   );
 };
